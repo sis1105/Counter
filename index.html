@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counting Script </title>
+    <link rel="stylesheet" href="S.css">
+     
+</head>
+<body>
+    <div class="container">
+        <div id="count">Count: 0</div>
+    <div class="button-row">
+        <button id="dec">
+            <span class="text">Decrement</span>
+            <span class="icon">-</span>
+        </button>
+
+        <button id="inc">
+            <span class="text">Increment</span>
+            <span class="icon">+</span>
+        </button>
+    </div>
+    <button id="reset">
+        <span class="text">Reset</span>
+        <span class="icon">↻</span>
+    </button>
+    </div>
+   <script>
+    let count = 0;
+        const display = document.getElementById("count");
+        const inc = document.getElementById("inc");
+        const dec = document.getElementById("dec");
+        const reset = document.getElementById("reset");
+
+        display.textContent = "Count: " + count;
+
+        inc.addEventListener("click", function () {
+            count++;
+            display.textContent = "Count: " + count;
+        });
+
+        dec.addEventListener("click", function () {
+            count--;
+            display.textContent = "Count: " + count;
+        });
+
+        reset.addEventListener("click", function () {
+            count = 0;
+            display.textContent = "Count: " + count;
+        });
+   </script>
+</body>
+
+</html>
